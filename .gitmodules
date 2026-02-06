@@ -1,0 +1,12 @@
+[submodule "S1_model_furtuna"]
+	path = S1_model_furtuna
+	url = https://github.com/maidenmothercrone/S1_model_furtuna.git
+[submodule "S2_model_furtuna"]
+	path = S2_model_furtuna
+	url = https://github.com/maidenmothercrone/S2_model_furtuna.git
+[submodule "S3_model_furtuna"]
+	path = S3_model_furtuna
+	url = https://github.com/maidenmothercrone/S3_model_furtuna.git
+[submodule "S4_model_furtuna"]
+	path = S4_model_furtuna
+	url = https://github.com/maidenmothercrone/S4_model_furtuna.git
